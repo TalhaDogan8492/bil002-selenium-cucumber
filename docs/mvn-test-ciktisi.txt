@@ -1,0 +1,212 @@
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running tr.edu.sakarya.bil002.ui.runner.CucumberTestRunner
+
+Senaryo: Standart kullanıcı giriş yapınca ürün kataloğunu görür                     # features/giris.feature:9
+Ara 08, 2026 5:47:12 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki giriş sayfasını açtım                                                  # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.girisSayfasiniActim()
+  Eğer ki "standard_user" kullanıcı adı ve "secret_sauce" şifresiyle giriş yaparsam # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.bilgileriyleGirisYaparsam(java.lang.String,java.lang.String)
+  O zaman ürünler sayfasına yönlendirilmeliyim                                      # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.urunlerSayfasinaYonlendirilmeliyim()
+  Ve sayfa başlığı "Products" olmalı                                                # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.sayfaBasligiOlmali(java.lang.String)
+  Ve katalogda 6 ürün listelenmeli                                                  # tr.edu.sakarya.bil002.ui.stepdefs.UrunKataloguAdimlari.katalogdaUrunListelenmeli(int)
+
+Senaryo taslağı: Hatalı veya eksik bilgiyle giriş reddedilir                          # features/giris.feature:22
+Ara 08, 2026 5:47:13 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki giriş sayfasını açtım                                                    # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.girisSayfasiniActim()
+  Eğer ki "locked_out_user" kullanıcı adı ve "secret_sauce" şifresiyle giriş yaparsam # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.bilgileriyleGirisYaparsam(java.lang.String,java.lang.String)
+  O zaman giriş sayfasında olmalıyım                                                  # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.girisSayfasindaOlmaliyim()
+  Ve "Epic sadface: Sorry, this user has been locked out." giriş uyarısını görmeliyim # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.girisUyarisiniGormeliyim(java.lang.String)
+
+Senaryo taslağı: Hatalı veya eksik bilgiyle giriş reddedilir                                                # features/giris.feature:23
+Ara 08, 2026 5:47:15 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki giriş sayfasını açtım                                                                          # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.girisSayfasiniActim()
+  Eğer ki "standard_user" kullanıcı adı ve "Secret_Sauce" şifresiyle giriş yaparsam                         # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.bilgileriyleGirisYaparsam(java.lang.String,java.lang.String)
+  O zaman giriş sayfasında olmalıyım                                                                        # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.girisSayfasindaOlmaliyim()
+  Ve "Epic sadface: Username and password do not match any user in this service" giriş uyarısını görmeliyim # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.girisUyarisiniGormeliyim(java.lang.String)
+
+Senaryo taslağı: Hatalı veya eksik bilgiyle giriş reddedilir            # features/giris.feature:24
+Ara 08, 2026 5:47:16 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki giriş sayfasını açtım                                      # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.girisSayfasiniActim()
+  Eğer ki "standard_user" kullanıcı adı ve "" şifresiyle giriş yaparsam # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.bilgileriyleGirisYaparsam(java.lang.String,java.lang.String)
+  O zaman giriş sayfasında olmalıyım                                    # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.girisSayfasindaOlmaliyim()
+  Ve "Epic sadface: Password is required" giriş uyarısını görmeliyim    # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.girisUyarisiniGormeliyim(java.lang.String)
+
+Senaryo taslağı: Hatalı veya eksik bilgiyle giriş reddedilir         # features/giris.feature:25
+Ara 08, 2026 5:47:18 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki giriş sayfasını açtım                                   # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.girisSayfasiniActim()
+  Eğer ki "" kullanıcı adı ve "" şifresiyle giriş yaparsam           # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.bilgileriyleGirisYaparsam(java.lang.String,java.lang.String)
+  O zaman giriş sayfasında olmalıyım                                 # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.girisSayfasindaOlmaliyim()
+  Ve "Epic sadface: Username is required" giriş uyarısını görmeliyim # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.girisUyarisiniGormeliyim(java.lang.String)
+
+Senaryo: Çıkış yapan kullanıcı korumalı sayfaya adresle bile giremez                                          # features/giris.feature:27
+Ara 08, 2026 5:47:19 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki giriş sayfasını açtım                                                                            # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.girisSayfasiniActim()
+  Eğer ki "standard_user" kullanıcı adı ve "secret_sauce" şifresiyle giriş yaparsam                           # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.bilgileriyleGirisYaparsam(java.lang.String,java.lang.String)
+  Ve menüden çıkış yaparsam                                                                                   # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.menudenCikisYaparsam()
+  O zaman giriş sayfasında olmalıyım                                                                          # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.girisSayfasindaOlmaliyim()
+  Eğer ki ürünler sayfasının adresine doğrudan gidersem                                                       # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.urunlerAdresineDogrudanGidersem()
+  O zaman giriş sayfasında olmalıyım                                                                          # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.girisSayfasindaOlmaliyim()
+  Ve "Epic sadface: You can only access '/inventory.html' when you are logged in." giriş uyarısını görmeliyim # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.girisUyarisiniGormeliyim(java.lang.String)
+
+Senaryo: Geçerli teslimat bilgileriyle sipariş tamamlanır ve tutarlar doğru hesaplanır # features/odeme.feature:12
+Ara 08, 2026 5:47:22 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki "standard_user" olarak giriş yaptım                                       # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.olarakGirisYaptim(java.lang.String)
+  Ve sepetimde şu ürünler var:                                                         # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.sepetimdeSuUrunlerVar(java.util.List<java.lang.String>)
+    | Sauce Labs Backpack   |
+    | Sauce Labs Bike Light |
+  Eğer ki sepetten ödemeye geçip "Muhammed", "Doğan", "54050" bilgilerini girersem     # tr.edu.sakarya.bil002.ui.stepdefs.OdemeAdimlari.odemeyeGecipBilgileriGirersem(java.lang.String,java.lang.String,java.lang.String)
+  O zaman ödeme özetinde sepete eklediğim ürünler listelenmeli                         # tr.edu.sakarya.bil002.ui.stepdefs.OdemeAdimlari.ozetteEklediklerimListelenmeli()
+  Ve ara toplam ürün fiyatlarının toplamına eşit olmalı                                # tr.edu.sakarya.bil002.ui.stepdefs.OdemeAdimlari.araToplamDogruOlmali()
+  Ve genel toplam ara toplam ile verginin toplamına eşit olmalı                        # tr.edu.sakarya.bil002.ui.stepdefs.OdemeAdimlari.genelToplamDogruOlmali()
+  Eğer ki siparişi tamamlarsam                                                         # tr.edu.sakarya.bil002.ui.stepdefs.OdemeAdimlari.siparisiTamamlarsam()
+  O zaman "Thank you for your order!" teşekkür mesajını görmeliyim                     # tr.edu.sakarya.bil002.ui.stepdefs.OdemeAdimlari.tesekkurMesajiniGormeliyim(java.lang.String)
+  Ve sepet rozeti görünmemeli                                                          # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.sepetRozetiGorunmemeli()
+
+Senaryo taslağı: Eksik teslimat bilgisiyle ödemeye devam edilemez          # features/odeme.feature:28
+Ara 08, 2026 5:47:24 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki "standard_user" olarak giriş yaptım                           # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.olarakGirisYaptim(java.lang.String)
+  Ve sepetimde şu ürünler var:                                             # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.sepetimdeSuUrunlerVar(java.util.List<java.lang.String>)
+    | Sauce Labs Backpack   |
+    | Sauce Labs Bike Light |
+  Eğer ki sepetten ödemeye geçip "", "Doğan", "54050" bilgilerini girersem # tr.edu.sakarya.bil002.ui.stepdefs.OdemeAdimlari.odemeyeGecipBilgileriGirersem(java.lang.String,java.lang.String,java.lang.String)
+  O zaman teslimat bilgileri sayfasında kalmalıyım                         # tr.edu.sakarya.bil002.ui.stepdefs.OdemeAdimlari.teslimatSayfasindaKalmaliyim()
+  Ve formda "Error: First Name is required" uyarısı görünmeli              # tr.edu.sakarya.bil002.ui.stepdefs.OdemeAdimlari.formdaUyariGorunmeli(java.lang.String)
+
+Senaryo taslağı: Eksik teslimat bilgisiyle ödemeye devam edilemez             # features/odeme.feature:29
+Ara 08, 2026 5:47:26 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki "standard_user" olarak giriş yaptım                              # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.olarakGirisYaptim(java.lang.String)
+  Ve sepetimde şu ürünler var:                                                # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.sepetimdeSuUrunlerVar(java.util.List<java.lang.String>)
+    | Sauce Labs Backpack   |
+    | Sauce Labs Bike Light |
+  Eğer ki sepetten ödemeye geçip "Muhammed", "", "54050" bilgilerini girersem # tr.edu.sakarya.bil002.ui.stepdefs.OdemeAdimlari.odemeyeGecipBilgileriGirersem(java.lang.String,java.lang.String,java.lang.String)
+  O zaman teslimat bilgileri sayfasında kalmalıyım                            # tr.edu.sakarya.bil002.ui.stepdefs.OdemeAdimlari.teslimatSayfasindaKalmaliyim()
+  Ve formda "Error: Last Name is required" uyarısı görünmeli                  # tr.edu.sakarya.bil002.ui.stepdefs.OdemeAdimlari.formdaUyariGorunmeli(java.lang.String)
+
+Senaryo taslağı: Eksik teslimat bilgisiyle ödemeye devam edilemez             # features/odeme.feature:30
+Ara 08, 2026 5:47:28 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki "standard_user" olarak giriş yaptım                              # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.olarakGirisYaptim(java.lang.String)
+  Ve sepetimde şu ürünler var:                                                # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.sepetimdeSuUrunlerVar(java.util.List<java.lang.String>)
+    | Sauce Labs Backpack   |
+    | Sauce Labs Bike Light |
+  Eğer ki sepetten ödemeye geçip "Muhammed", "Doğan", "" bilgilerini girersem # tr.edu.sakarya.bil002.ui.stepdefs.OdemeAdimlari.odemeyeGecipBilgileriGirersem(java.lang.String,java.lang.String,java.lang.String)
+  O zaman teslimat bilgileri sayfasında kalmalıyım                            # tr.edu.sakarya.bil002.ui.stepdefs.OdemeAdimlari.teslimatSayfasindaKalmaliyim()
+  Ve formda "Error: Postal Code is required" uyarısı görünmeli                # tr.edu.sakarya.bil002.ui.stepdefs.OdemeAdimlari.formdaUyariGorunmeli(java.lang.String)
+
+Senaryo: Ödeme iptal edilince ürünler sepette kalır           # features/odeme.feature:32
+Ara 08, 2026 5:47:29 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki "standard_user" olarak giriş yaptım              # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.olarakGirisYaptim(java.lang.String)
+  Ve sepetimde şu ürünler var:                                # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.sepetimdeSuUrunlerVar(java.util.List<java.lang.String>)
+    | Sauce Labs Backpack   |
+    | Sauce Labs Bike Light |
+  Eğer ki sepetten ödemeye geçip ödemeyi iptal edersem        # tr.edu.sakarya.bil002.ui.stepdefs.OdemeAdimlari.odemeyiIptalEdersem()
+  O zaman sepet sayfasına dönmeliyim                          # tr.edu.sakarya.bil002.ui.stepdefs.OdemeAdimlari.sepetSayfasinaDonmeliyim()
+  Ve sepet sayfasında yalnızca eklediğim ürünler listelenmeli # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.sepetteYalnizcaEklediklerim()
+  Ve sepet rozetinde 2 görünmeli                              # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.sepetRozetindeGorunmeli(int)
+
+Senaryo: Birden fazla ürün sepete eklenir                     # features/sepet.feature:9
+Ara 08, 2026 5:47:31 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki "standard_user" olarak giriş yaptım              # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.olarakGirisYaptim(java.lang.String)
+  Eğer ki şu ürünleri sepete eklersem:                        # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.suUrunleriSepeteEklersem(java.util.List<java.lang.String>)
+    | Sauce Labs Backpack   |
+    | Sauce Labs Bike Light |
+    | Sauce Labs Onesie     |
+  O zaman sepet rozetinde 3 görünmeli                         # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.sepetRozetindeGorunmeli(int)
+  Ve sepet sayfasında yalnızca eklediğim ürünler listelenmeli # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.sepetteYalnizcaEklediklerim()
+
+Senaryo: Sepetten çıkarılan ürün sepette görünmez             # features/sepet.feature:17
+Ara 08, 2026 5:47:33 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki "standard_user" olarak giriş yaptım              # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.olarakGirisYaptim(java.lang.String)
+  Eğer ki şu ürünleri sepete eklersem:                        # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.suUrunleriSepeteEklersem(java.util.List<java.lang.String>)
+    | Sauce Labs Backpack     |
+    | Sauce Labs Bolt T-Shirt |
+  Ve "Sauce Labs Backpack" ürününü sepetten çıkarırsam        # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.urunuSepettenCikarirsam(java.lang.String)
+  O zaman sepet rozetinde 1 görünmeli                         # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.sepetRozetindeGorunmeli(int)
+  Ve sepet sayfasında yalnızca eklediğim ürünler listelenmeli # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.sepetteYalnizcaEklediklerim()
+
+Senaryo: Son ürün çıkarılınca rozet kaybolur ve sepet boş kalır # features/sepet.feature:25
+Ara 08, 2026 5:47:35 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki "standard_user" olarak giriş yaptım                # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.olarakGirisYaptim(java.lang.String)
+  Eğer ki şu ürünleri sepete eklersem:                          # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.suUrunleriSepeteEklersem(java.util.List<java.lang.String>)
+    | Sauce Labs Onesie |
+  Ve "Sauce Labs Onesie" ürününü sepetten çıkarırsam            # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.urunuSepettenCikarirsam(java.lang.String)
+  O zaman sepet rozeti görünmemeli                              # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.sepetRozetiGorunmemeli()
+  Ve sepet sayfası boş olmalı                                   # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.sepetSayfasiBosOlmali()
+
+Senaryo: Sepet, sayfalar arasında gezinirken korunur # features/sepet.feature:32
+Ara 08, 2026 5:47:37 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki "standard_user" olarak giriş yaptım     # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.olarakGirisYaptim(java.lang.String)
+  Eğer ki şu ürünleri sepete eklersem:               # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.suUrunleriSepeteEklersem(java.util.List<java.lang.String>)
+    | Sauce Labs Fleece Jacket |
+  Ve sepete gidip alışverişe devam edersem           # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.sepeteGidipAlisveriseDevamEdersem()
+  O zaman ürünler sayfasına yönlendirilmeliyim       # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.urunlerSayfasinaYonlendirilmeliyim()
+  Ve sepet rozetinde 1 görünmeli                     # tr.edu.sakarya.bil002.ui.stepdefs.SepetAdimlari.sepetRozetindeGorunmeli(int)
+
+Senaryo taslağı: Katalog seçilen ölçüte göre sıralanır    # features/urun_katalogu.feature:15
+Ara 08, 2026 5:47:39 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki "standard_user" olarak giriş yaptım          # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.olarakGirisYaptim(java.lang.String)
+  Eğer ki ürünleri "Name (A to Z)" seçeneğiyle sıralarsam # tr.edu.sakarya.bil002.ui.stepdefs.UrunKataloguAdimlari.urunleriSiralarsam(java.lang.String)
+  O zaman ürünler ada göre artan sırada listelenmeli      # tr.edu.sakarya.bil002.ui.stepdefs.UrunKataloguAdimlari.urunlerSiradaListelenmeli(java.lang.String,java.lang.String)
+
+Senaryo taslağı: Katalog seçilen ölçüte göre sıralanır    # features/urun_katalogu.feature:16
+Ara 08, 2026 5:47:41 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki "standard_user" olarak giriş yaptım          # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.olarakGirisYaptim(java.lang.String)
+  Eğer ki ürünleri "Name (Z to A)" seçeneğiyle sıralarsam # tr.edu.sakarya.bil002.ui.stepdefs.UrunKataloguAdimlari.urunleriSiralarsam(java.lang.String)
+  O zaman ürünler ada göre azalan sırada listelenmeli     # tr.edu.sakarya.bil002.ui.stepdefs.UrunKataloguAdimlari.urunlerSiradaListelenmeli(java.lang.String,java.lang.String)
+
+Senaryo taslağı: Katalog seçilen ölçüte göre sıralanır          # features/urun_katalogu.feature:17
+Ara 08, 2026 5:47:42 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki "standard_user" olarak giriş yaptım                # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.olarakGirisYaptim(java.lang.String)
+  Eğer ki ürünleri "Price (low to high)" seçeneğiyle sıralarsam # tr.edu.sakarya.bil002.ui.stepdefs.UrunKataloguAdimlari.urunleriSiralarsam(java.lang.String)
+  O zaman ürünler fiyata göre artan sırada listelenmeli         # tr.edu.sakarya.bil002.ui.stepdefs.UrunKataloguAdimlari.urunlerSiradaListelenmeli(java.lang.String,java.lang.String)
+
+Senaryo taslağı: Katalog seçilen ölçüte göre sıralanır          # features/urun_katalogu.feature:18
+Ara 08, 2026 5:47:44 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki "standard_user" olarak giriş yaptım                # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.olarakGirisYaptim(java.lang.String)
+  Eğer ki ürünleri "Price (high to low)" seçeneğiyle sıralarsam # tr.edu.sakarya.bil002.ui.stepdefs.UrunKataloguAdimlari.urunleriSiralarsam(java.lang.String)
+  O zaman ürünler fiyata göre azalan sırada listelenmeli        # tr.edu.sakarya.bil002.ui.stepdefs.UrunKataloguAdimlari.urunlerSiradaListelenmeli(java.lang.String,java.lang.String)
+
+Senaryo: Ürün detay sayfası katalogdaki bilgilerle tutarlıdır                            # features/urun_katalogu.feature:20
+Ara 08, 2026 5:47:46 �S org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+  Diyelim ki "standard_user" olarak giriş yaptım                                         # tr.edu.sakarya.bil002.ui.stepdefs.GirisAdimlari.olarakGirisYaptim(java.lang.String)
+  Eğer ki katalogda "Sauce Labs Fleece Jacket" ürününün fiyatını not edip ürünü açarsam  # tr.edu.sakarya.bil002.ui.stepdefs.UrunKataloguAdimlari.fiyatiNotEdipUrunuAcarsam(java.lang.String)
+  O zaman detay sayfasında "Sauce Labs Fleece Jacket" adı ve not ettiğim fiyat görünmeli # tr.edu.sakarya.bil002.ui.stepdefs.UrunKataloguAdimlari.detaySayfasindaAdVeFiyatGorunmeli(java.lang.String)
+  Eğer ki ürünlere geri dönersem                                                         # tr.edu.sakarya.bil002.ui.stepdefs.UrunKataloguAdimlari.urunlereGeriDonersem()
+  O zaman katalogda 6 ürün listelenmeli                                                  # tr.edu.sakarya.bil002.ui.stepdefs.UrunKataloguAdimlari.katalogdaUrunListelenmeli(int)
+
+20 Scenarios (20 passed)
+94 Steps (94 passed)
+0m36,714s
+
+
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 36.96 s -- in tr.edu.sakarya.bil002.ui.runner.CucumberTestRunner
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 20, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  40.934 s
+[INFO] Finished at: 2026-12-08T17:47:48+03:00
+[INFO] ------------------------------------------------------------------------
